@@ -1,0 +1,25 @@
+{
+  "name": "llama_parse",
+  "version": "1.0.0",
+  "description": "POC to demonstrate LlamaParse's capabilities",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js"
+  },
+  "keywords": [],
+  "author": "Akshay Rajpurohit",
+  "license": "ISC",
+  "packageManager": "pnpm@10.17.1",
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@llamaindex/llama-cloud": "^1.8.0",
+    "dotenv": "^17.3.1"
+  }
+}
